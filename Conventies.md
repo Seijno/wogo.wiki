@@ -25,13 +25,16 @@ Dit moet voor zowel de buttons als de afbeeldingen.
 ### Font Sizes
 
 * H1 - 2rem
-* H2 / subkopjes - 1.5rem
+* H2 / subkopjes - 1.5rem evt Bold gebruiken
 * P - 1rem
 
 ### Font families
 
 * H1 - Lulo Clean One
-* H2 - Lulo Clean One
+* H2 - Lulo Clean One / Brandon Grotesque
 * P - Brandon Grotesque
+
+![Schermafbeelding 2024-10-04 om 3 27 45 PM](https://github.com/user-attachments/assets/42817f13-7887-4fd7-ab5e-d0b481b26181)
+
 
 Fall Back fonts: Tenor Sans, Sans-Serif
