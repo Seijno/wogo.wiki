@@ -12,3 +12,9 @@ We houden de standaard aan van 2 spaties per tab.
 * DOD
 
 ## Code
+
+## Design
+
+Voor de corner radius gebruiken wij 15px.
+
+Dit moet voor zowel de buttons als de afbeeldingen.
